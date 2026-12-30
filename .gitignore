@@ -1,0 +1,14 @@
+# Binaries & downloads
+Hole.exe
+tools/*.exe
+tools/*.zip
+Downloads/
+settings.txt
+
+# Build artifacts
+*.obj
+*.res
+*.pdb
+bin/
+obj/
+.vs/
